@@ -9,7 +9,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Customer Support Agents (29)](#customer-support-agents)
 - [Data & Analytics Agents (24)](#data--analytics-agents)
 - [Marketing Agents (18)](#marketing-agents)
-- [Open-Source Agents (9)](#open-source-agents)
+- [Open-Source Agents (10)](#open-source-agents)
 - [Personal & Productivity Agents (17)](#personal--productivity-agents)
 - [Research Agents (26)](#research-agents)
 - [Sales Agents (31)](#sales-agents)
@@ -182,6 +182,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Open Interpreter](https://www.openinterpreter.com/) - Open-source coding agent designed for inexpensive and open-weight models. ([Read more](/details/open-interpreter.md)) `Open Source` `AI-Powered`
 - [OpenClaw](https://openclaw.ai/) - Open-source personal agent that runs on your machine, connects to messaging apps and carries out tasks on your behalf. ([Read more](/details/openclaw.md)) `Open Source` `Self-Hosted`
 - [OpenManus](https://github.com/FoundationAgents/OpenManus) - Open-source general agent that plans tasks and uses tools such as a browser and code execution. ([Read more](/details/openmanus.md)) `Open Source` `AI-Powered`
+- [Orkas](https://orkas.ai/) - Local-first desktop AI workspace that coordinates specialist agents across multi-step projects. A free plan is available. ([Read more](/details/orkas.md)) `AI-Powered` `Open Source` `Multi-Agent` `Free Plan`
 
 ## Personal & Productivity Agents
 
