@@ -7,7 +7,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Browser & Computer-Use Agents (19)](#browser--computer-use-agents)
 - [Coding Agents (50)](#coding-agents)
 - [Customer Support Agents (29)](#customer-support-agents)
-- [Data & Analytics Agents (24)](#data--analytics-agents)
+- [Data & Analytics Agents (25)](#data--analytics-agents)
 - [Marketing Agents (18)](#marketing-agents)
 - [Open-Source Agents (10)](#open-source-agents)
 - [Personal & Productivity Agents (17)](#personal--productivity-agents)
@@ -133,6 +133,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Dot](https://www.getdot.ai/) - AI data analyst that answers questions in Slack and Teams using a company's data. ([Read more](/details/dot.md)) `AI-Powered`
 - [Fabi.ai](https://www.fabi.ai/) - Analytics workspace where an AI agent writes SQL and Python and builds dashboards. ([Read more](/details/fabi-ai.md)) `AI-Powered`
 - [Hex](https://hex.tech/) - Collaborative analytics workspace with agents that write SQL and Python and build analyses. ([Read more](/details/hex.md)) `AI-Powered`
+- [Improvado AI Agent](https://improvado.io/products/ai-agent) - Answers questions about connected marketing data and compares ad spend, conversions, and acquisition costs across channels. ([Read more](/details/improvado-ai-agent.md)) `AI-Powered` `Enterprise`
 - [Julius AI](https://julius.ai/) - Data analysis agent that cleans data, runs analyses, builds charts and writes code from chat. ([Read more](/details/julius-ai.md)) `AI-Powered` `Freemium`
 - [Mito](https://www.trymito.io/) - AI tool for Jupyter notebooks with a Jupyter agent, SQL and database connections, and Streamlit apps for analysis and automation. ([Read more](/details/mito.md)) `AI-Powered`
 - [PandasAI](https://pandas-ai.com/) - Open-source project for asking questions of data in natural language, whose site now promotes an AI dashboard for business intelligence and reporting. ([Read more](/details/pandasai.md)) `Open Source` `AI-Powered`
