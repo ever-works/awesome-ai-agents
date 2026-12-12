@@ -8,11 +8,11 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Coding Agents (50)](#coding-agents)
 - [Customer Support Agents (29)](#customer-support-agents)
 - [Data & Analytics Agents (25)](#data--analytics-agents)
-- [Marketing Agents (18)](#marketing-agents)
+- [Marketing Agents (19)](#marketing-agents)
 - [Open-Source Agents (10)](#open-source-agents)
 - [Personal & Productivity Agents (17)](#personal--productivity-agents)
 - [Research Agents (26)](#research-agents)
-- [Sales Agents (31)](#sales-agents)
+- [Sales Agents (32)](#sales-agents)
 - [Workflow & Operations Agents (42)](#workflow--operations-agents)
 
 
@@ -171,6 +171,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Profound](https://www.tryprofound.com/) - AI marketing platform that shows what customers ask AI assistants, deploys agents to act on it and measures the results. ([Read more](/details/profound.md)) `AI-Powered` `Enterprise`
 - [Search Atlas](https://searchatlas.com/) - SEO automation platform that automates content creation, ad management, technical repairs and site monitoring, and tracks visibility in Google and AI answers. ([Read more](/details/search-atlas.md)) `AI-Powered`
 - [Typeface](https://www.typeface.ai/) - Enterprise marketing platform with agents that create and manage brand content. ([Read more](/details/typeface.md)) `AI-Powered` `Enterprise`
+- [Vidmoat](https://vidmoat.com/) - Agentic AI video editor: describe the video and its agent edits your footage on a real, editable timeline. ([Read more](/details/vidmoat.md)) `AI-Powered` `Freemium`
 
 ## Open-Source Agents
 
@@ -247,6 +248,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Clay](https://www.clay.com/) - Platform for pulling data from many sources, running agentic workflows and launching go-to-market campaigns. ([Read more](/details/clay.md)) `AI-Powered` `Freemium`
 - [Common Room](https://www.commonroom.io/) - Signals platform with AI agents that research prospects and prepare outreach. ([Read more](/details/common-room.md)) `AI-Powered`
 - [Conversica](https://www.conversica.com/) - Conversational AI agents that follow up with leads over email and text and hand them to sales. ([Read more](/details/conversica.md)) `AI-Powered` `Enterprise`
+- [Cueston](https://cueston.com/) - AI agents for SaaS: a sales agent that demos the product to website visitors and qualifies leads, and a product agent that answers how-to questions inside the signed-in app and points at or clicks the right button. ([Read more](/details/cueston.md)) `AI-Powered` `Freemium` `Free Plan`
 - [Gong](https://www.gong.io/) - Revenue intelligence platform with AI agents that analyze sales calls and assist deals. ([Read more](/details/gong.md)) `AI-Powered` `Enterprise`
 - [HubSpot Breeze](https://www.hubspot.com/products/artificial-intelligence) - HubSpot's AI agents for prospecting, customer support and content tasks inside its CRM. ([Read more](/details/hubspot-breeze.md)) `AI-Powered`
 - [Instantly](https://instantly.ai/) - Cold email platform with AI features for outreach and lead data. ([Read more](/details/instantly.md)) `AI-Powered`
