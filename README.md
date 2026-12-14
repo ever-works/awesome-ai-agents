@@ -12,7 +12,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Open-Source Agents (10)](#open-source-agents)
 - [Personal & Productivity Agents (17)](#personal--productivity-agents)
 - [Research Agents (26)](#research-agents)
-- [Sales Agents (32)](#sales-agents)
+- [Sales Agents (33)](#sales-agents)
 - [Workflow & Operations Agents (42)](#workflow--operations-agents)
 
 
@@ -254,6 +254,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Instantly](https://instantly.ai/) - Cold email platform with AI features for outreach and lead data. ([Read more](/details/instantly.md)) `AI-Powered`
 - [Landbase](https://www.landbase.com/) - Data service with people and company records that AI agents can query through Claude, ChatGPT or any MCP-capable agent. ([Read more](/details/landbase.md)) `AI-Powered`
 - [Lavender](https://www.lavender.ai/) - Email coaching and AI writing tool that helps sales reps improve outreach emails. ([Read more](/details/lavender.md)) `AI-Powered`
+- [Lead Scorer](https://lead-scorer.com/) - Outbound sales agent for small B2B teams: it finds companies and decision-makers that match a brief, scores them, and drafts LinkedIn and email messages that a person approves before anything is sent. It also works from Claude, ChatGPT or Codex through a hosted MCP server. ([Read more](/details/lead-scorer.md)) `AI-Powered` `Freemium` `Free Plan`
 - [Nooks](https://www.nooks.ai/) - AI sales platform with a virtual assistant that dials and researches accounts for sales reps. ([Read more](/details/nooks.md)) `AI-Powered`
 - [Octave](https://www.octavehq.com/) - Go-to-market platform that gives outbound agents context on personas and messaging. ([Read more](/details/octave.md)) `AI-Powered`
 - [Orum](https://www.orum.com/) - Calling platform with AI dialing and agents that qualify leads over the phone. ([Read more](/details/orum.md)) `AI-Powered`
