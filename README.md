@@ -5,11 +5,11 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 ## 📑 Table of Contents
 
 - [Browser & Computer-Use Agents (19)](#browser--computer-use-agents)
-- [Coding Agents (50)](#coding-agents)
+- [Coding Agents (51)](#coding-agents)
 - [Customer Support Agents (29)](#customer-support-agents)
 - [Data & Analytics Agents (25)](#data--analytics-agents)
-- [Marketing Agents (19)](#marketing-agents)
-- [Open-Source Agents (10)](#open-source-agents)
+- [Marketing Agents (20)](#marketing-agents)
+- [Open-Source Agents (11)](#open-source-agents)
 - [Personal & Productivity Agents (17)](#personal--productivity-agents)
 - [Research Agents (26)](#research-agents)
 - [Sales Agents (33)](#sales-agents)
@@ -77,6 +77,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [OpenAI Codex](https://openai.com/codex/) - Coding agent that runs tasks in cloud sandboxes or locally from a CLI and IDE, writing features, fixing bugs and proposing pull requests. ([Read more](/details/openai-codex.md)) `AI-Powered` `Paid`
 - [OpenCode](https://opencode.ai/) - Open-source terminal coding agent with a TUI, supporting many model providers. ([Read more](/details/opencode.md)) `Open Source` `AI-Powered`
 - [OpenHands](https://openhands.dev/) - Open-source platform of software development agents that write code, run commands and browse the web in a sandbox. ([Read more](/details/openhands.md)) `Open Source` `AI-Powered`
+- [Orbi](https://orbi.build/) - Orbi turns GitHub Issues into reviewed, merged code and tagged releases: an AI agent writes the code, a separate review verifies it, and Orbi ships. ([Read more](/details/orbi.md)) `AI-Powered` `Open Source` `Self-Hosted` `Free Trial`
 - [Poolside](https://poolside.ai/) - Foundation model company that builds agentic coding models, including open-weight ones, for software teams. ([Read more](/details/poolside.md)) `AI-Powered` `Enterprise`
 - [Qodo](https://www.qodo.ai/) - AI code review platform that reviews pull requests with full codebase context and enforceable rules, and runs local reviews inside coding agents. ([Read more](/details/qodo.md)) `AI-Powered` `Freemium`
 - [Qwen Code](https://github.com/QwenLM/qwen-code) - Command-line coding agent adapted from Gemini CLI and tuned for Qwen models. ([Read more](/details/qwen-code.md)) `Open Source` `AI-Powered`
@@ -170,6 +171,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Predis.ai](https://predis.ai/) - AI ad generator that turns text prompts into ads and video ads, with social post creation. ([Read more](/details/predis-ai.md)) `AI-Powered` `Freemium`
 - [Profound](https://www.tryprofound.com/) - AI marketing platform that shows what customers ask AI assistants, deploys agents to act on it and measures the results. ([Read more](/details/profound.md)) `AI-Powered` `Enterprise`
 - [Search Atlas](https://searchatlas.com/) - SEO automation platform that automates content creation, ad management, technical repairs and site monitoring, and tracks visibility in Google and AI answers. ([Read more](/details/search-atlas.md)) `AI-Powered`
+- [SpokesX](https://www.spokesx.com/) - AI video marketing workspace whose SpokesX Agent plans campaigns, writes scripts and designs videos with reusable AI actors, showing the credit cost before each generation. ([Read more](/details/spokesx.md)) `AI-Powered` `Paid`
 - [Typeface](https://www.typeface.ai/) - Enterprise marketing platform with agents that create and manage brand content. ([Read more](/details/typeface.md)) `AI-Powered` `Enterprise`
 - [Vidmoat](https://vidmoat.com/) - Agentic AI video editor: describe the video and its agent edits your footage on a real, editable timeline. ([Read more](/details/vidmoat.md)) `AI-Powered` `Freemium`
 
@@ -185,6 +187,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [OpenClaw](https://openclaw.ai/) - Open-source personal agent that runs on your machine, connects to messaging apps and carries out tasks on your behalf. ([Read more](/details/openclaw.md)) `Open Source` `Self-Hosted`
 - [OpenManus](https://github.com/FoundationAgents/OpenManus) - Open-source general agent that plans tasks and uses tools such as a browser and code execution. ([Read more](/details/openmanus.md)) `Open Source` `AI-Powered`
 - [Orkas](https://orkas.ai/) - Local-first desktop AI workspace that coordinates specialist agents across multi-step projects. A free plan is available. ([Read more](/details/orkas.md)) `AI-Powered` `Open Source` `Multi-Agent` `Free Plan`
+- [TulipFarm](https://tulipfarm.ai/) - Open-source, self-hostable workspace where agents run a team's business operations on shared records, docs and workflows, with human approval for actions that matter. ([Read more](/details/tulipfarm.md)) `AI-Powered` `Open Source` `Self-Hosted`
 
 ## Personal & Productivity Agents
 
