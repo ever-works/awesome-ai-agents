@@ -5,14 +5,14 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 ## 📑 Table of Contents
 
 - [Browser & Computer-Use Agents (19)](#browser--computer-use-agents)
-- [Coding Agents (51)](#coding-agents)
+- [Coding Agents (52)](#coding-agents)
 - [Customer Support Agents (30)](#customer-support-agents)
 - [Data & Analytics Agents (25)](#data--analytics-agents)
 - [Marketing Agents (20)](#marketing-agents)
 - [Open-Source Agents (11)](#open-source-agents)
 - [Personal & Productivity Agents (17)](#personal--productivity-agents)
 - [Research Agents (26)](#research-agents)
-- [Sales Agents (33)](#sales-agents)
+- [Sales Agents (34)](#sales-agents)
 - [Workflow & Operations Agents (42)](#workflow--operations-agents)
 
 
@@ -84,6 +84,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Refact.ai](https://refact.ai/) - Autonomous programming agent for IDEs that plans, edits, tests and debugs, with a self-hosted option. ([Read more](/details/refact-ai.md)) `AI-Powered` `Open Source`
 - [Replit Agent](https://replit.com/ai) - Agent inside the Replit workspace that builds, runs and deploys apps from a plain-language description. ([Read more](/details/replit-agent.md)) `AI-Powered` `Freemium`
 - [Rork](https://rork.com/) - Agent that generates mobile apps from prompts and previews them on a device. ([Read more](/details/rork.md)) `AI-Powered`
+- [Rush](https://getrush.ai/) - Rush is where a company builds its own agents and runs every one, by API, from any MCP client or on a schedule, each in its own cloud sandbox, with a record of what it did and what it cost. ([Read more](/details/rush-cloud.md)) `AI-Powered` `Paid` `Multi-Agent`
 - [SWE-agent](https://swe-agent.com/) - Research agent from Princeton and Stanford that fixes GitHub issues by exploring a repository and running commands. ([Read more](/details/swe-agent.md)) `Open Source` `AI-Powered`
 - [Tembo](https://www.tembo.io/) - Platform that routes tickets and issues to coding agents and tracks the resulting pull requests. ([Read more](/details/tembo.md)) `AI-Powered`
 - [Trae](https://www.trae.ai/) - AI IDE with a builder mode that plans and carries out multi-file development tasks. ([Read more](/details/trae.md)) `AI-Powered` `Free Plan`
@@ -253,6 +254,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Common Room](https://www.commonroom.io/) - Signals platform with AI agents that research prospects and prepare outreach. ([Read more](/details/common-room.md)) `AI-Powered`
 - [Conversica](https://www.conversica.com/) - Conversational AI agents that follow up with leads over email and text and hand them to sales. ([Read more](/details/conversica.md)) `AI-Powered` `Enterprise`
 - [Cueston](https://cueston.com/) - AI agents for SaaS: a sales agent that demos the product to website visitors and qualifies leads, and a product agent that answers how-to questions inside the signed-in app and points at or clicks the right button. ([Read more](/details/cueston.md)) `AI-Powered` `Freemium` `Free Plan`
+- [FirstSales](https://firstsales.io/) - AI SDR agents for cold email: they find and verify leads, write a personal email for each prospect, send it and follow up. Drafts can be approved before they go out, or sent on their own. ([Read more](/details/firstsales.md)) `AI-Powered` `Paid`
 - [Gong](https://www.gong.io/) - Revenue intelligence platform with AI agents that analyze sales calls and assist deals. ([Read more](/details/gong.md)) `AI-Powered` `Enterprise`
 - [HubSpot Breeze](https://www.hubspot.com/products/artificial-intelligence) - HubSpot's AI agents for prospecting, customer support and content tasks inside its CRM. ([Read more](/details/hubspot-breeze.md)) `AI-Powered`
 - [Instantly](https://instantly.ai/) - Cold email platform with AI features for outreach and lead data. ([Read more](/details/instantly.md)) `AI-Powered`
