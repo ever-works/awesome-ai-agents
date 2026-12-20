@@ -6,7 +6,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 
 - [Browser & Computer-Use Agents (19)](#browser--computer-use-agents)
 - [Coding Agents (51)](#coding-agents)
-- [Customer Support Agents (29)](#customer-support-agents)
+- [Customer Support Agents (30)](#customer-support-agents)
 - [Data & Analytics Agents (25)](#data--analytics-agents)
 - [Marketing Agents (20)](#marketing-agents)
 - [Open-Source Agents (11)](#open-source-agents)
@@ -101,6 +101,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Cresta](https://cresta.com/) - Contact-center platform with AI agents and real-time coaching for support teams. ([Read more](/details/cresta.md)) `AI-Powered` `Enterprise`
 - [Decagon](https://decagon.ai/) - AI customer support agents that resolve tickets and run workflows across channels. ([Read more](/details/decagon.md)) `AI-Powered` `Enterprise`
 - [Eesel AI](https://www.eesel.ai/) - AI agent that learns from help center and tickets to answer support queries. ([Read more](/details/eesel-ai.md)) `AI-Powered`
+- [ExoChat](https://exo-chat.com/) - AI customer support agent for online stores and SaaS teams, by Stamina AI OÜ in Estonia. It answers order status, delivery, returns, billing and account questions from the business's own content and hands harder ones to the team with the full history. Billed per resolved question. ([Read more](/details/exochat.md)) `AI-Powered` `Paid`
 - [Fini](https://usefini.com/) - AI support agent that answers tickets and performs actions in connected tools. ([Read more](/details/fini.md)) `AI-Powered`
 - [Forethought](https://forethought.ai/) - AI agents for support that resolve cases, route tickets and assist human agents. ([Read more](/details/forethought.md)) `AI-Powered` `Enterprise`
 - [Gladly](https://www.gladly.ai/) - Customer service platform for ecommerce brands that brings agentic commerce features into support. ([Read more](/details/gladly.md)) `AI-Powered`
