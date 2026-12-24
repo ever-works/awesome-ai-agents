@@ -248,6 +248,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Amplemarket](https://www.amplemarket.com/) - Sales platform with an AI copilot that finds leads and drafts outbound sequences. ([Read more](/details/amplemarket.md)) `AI-Powered`
 - [Apollo.io](https://www.apollo.io/) - Sales intelligence and engagement platform with AI assistants for prospecting and outreach. ([Read more](/details/apollo-io.md)) `AI-Powered` `Free Plan`
 - [Artisan](https://www.artisan.co/) - AI employee named Ava that researches leads and sends outbound sequences for sales teams. ([Read more](/details/artisan.md)) `AI-Powered`
+- [Autotouch AI](https://www.autotouch.ai/) - AI-first B2B sales engagement platform combining Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line parallel dialer), 2-way Attio/HubSpot sync, and hosted MCP. ([Read more](/details/autotouch-ai.md)) `Freemium` `AI-Powered` `Paid` `MCP`
 - [Bardeen](https://www.bardeen.ai/) - Lead sourcing tool with an agentic web scraper that qualifies prospects with AI and enriches their contact details. ([Read more](/details/bardeen.md)) `AI-Powered` `Freemium`
 - [Bland AI](https://www.bland.ai/) - Platform for AI phone agents that make and answer calls for sales and support. ([Read more](/details/bland-ai.md)) `AI-Powered`
 - [Clay](https://www.clay.com/) - Platform for pulling data from many sources, running agentic workflows and launching go-to-market campaigns. ([Read more](/details/clay.md)) `AI-Powered` `Freemium`
