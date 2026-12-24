@@ -9,10 +9,10 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Customer Support Agents (30)](#customer-support-agents)
 - [Data & Analytics Agents (25)](#data--analytics-agents)
 - [Marketing Agents (20)](#marketing-agents)
-- [Open-Source Agents (11)](#open-source-agents)
+- [Open-Source Agents (12)](#open-source-agents)
 - [Personal & Productivity Agents (17)](#personal--productivity-agents)
 - [Research Agents (26)](#research-agents)
-- [Sales Agents (35)](#sales-agents)
+- [Sales Agents (36)](#sales-agents)
 - [Workflow & Operations Agents (42)](#workflow--operations-agents)
 
 
@@ -185,6 +185,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [BabyAGI](https://github.com/yoheinakajima/babyagi) - Early open-source task-driven autonomous agent that creates and prioritizes tasks toward an objective. ([Read more](/details/babyagi.md))
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) - Open-source agent from Nous Research that keeps memory and learns reusable skills as it works. ([Read more](/details/hermes-agent.md)) `Open Source` `AI-Powered`
 - [Kortix CompanyOS](https://www.kortix.com/) - Open-source operating system for a company's agents, skills, memory and connectors kept in one repository, usable with any model, self-hosted or in the cloud. ([Read more](/details/kortix-companyos.md)) `AI-Powered`
+- [kwant](https://kwant.si/) - Self-hosted team of AI agents in one Rust binary. Bots share chats, hand work to each other with @mentions, run routines on a schedule and ask before risky steps. Free under AGPL-3.0; model use runs on your own accounts or API keys. ([Read more](/details/kwant.md)) `Open Source` `Self-Hosted` `Multi-Agent`
 - [Open Interpreter](https://www.openinterpreter.com/) - Open-source coding agent designed for inexpensive and open-weight models. ([Read more](/details/open-interpreter.md)) `Open Source` `AI-Powered`
 - [OpenClaw](https://openclaw.ai/) - Open-source personal agent that runs on your machine, connects to messaging apps and carries out tasks on your behalf. ([Read more](/details/openclaw.md)) `Open Source` `Self-Hosted`
 - [OpenManus](https://github.com/FoundationAgents/OpenManus) - Open-source general agent that plans tasks and uses tools such as a browser and code execution. ([Read more](/details/openmanus.md)) `Open Source` `AI-Powered`
@@ -248,6 +249,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Amplemarket](https://www.amplemarket.com/) - Sales platform with an AI copilot that finds leads and drafts outbound sequences. ([Read more](/details/amplemarket.md)) `AI-Powered`
 - [Apollo.io](https://www.apollo.io/) - Sales intelligence and engagement platform with AI assistants for prospecting and outreach. ([Read more](/details/apollo-io.md)) `AI-Powered` `Free Plan`
 - [Artisan](https://www.artisan.co/) - AI employee named Ava that researches leads and sends outbound sequences for sales teams. ([Read more](/details/artisan.md)) `AI-Powered`
+- [Autotouch AI](https://www.autotouch.ai/) - Sales engagement platform where AI agents research prospects, find work emails and mobile numbers, and draft outreach. Sequences combine email, calls and LinkedIn, and the user chooses which steps send on their own and which wait for approval. ([Read more](/details/autotouch-ai.md)) `AI-Powered` `Paid`
 - [Bardeen](https://www.bardeen.ai/) - Lead sourcing tool with an agentic web scraper that qualifies prospects with AI and enriches their contact details. ([Read more](/details/bardeen.md)) `AI-Powered` `Freemium`
 - [Bland AI](https://www.bland.ai/) - Platform for AI phone agents that make and answer calls for sales and support. ([Read more](/details/bland-ai.md)) `AI-Powered`
 - [Clay](https://www.clay.com/) - Platform for pulling data from many sources, running agentic workflows and launching go-to-market campaigns. ([Read more](/details/clay.md)) `AI-Powered` `Freemium`
