@@ -6,9 +6,9 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 
 - [Browser & Computer-Use Agents (19)](#browser--computer-use-agents)
 - [Coding Agents (52)](#coding-agents)
-- [Customer Support Agents (30)](#customer-support-agents)
+- [Customer Support Agents (31)](#customer-support-agents)
 - [Data & Analytics Agents (25)](#data--analytics-agents)
-- [Marketing Agents (20)](#marketing-agents)
+- [Marketing Agents (21)](#marketing-agents)
 - [Open-Source Agents (12)](#open-source-agents)
 - [Personal & Productivity Agents (17)](#personal--productivity-agents)
 - [Research Agents (26)](#research-agents)
@@ -98,6 +98,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Ada](https://www.ada.cx/) - AI customer service agent that handles inquiries across chat, email and voice. ([Read more](/details/ada.md)) `AI-Powered` `Enterprise`
 - [Assembled](https://www.assembled.com/) - Workforce management platform that schedules, forecasts and manages human agents, outsourcing vendors and AI agents in one place. ([Read more](/details/assembled.md)) `AI-Powered`
 - [Cognigy](https://www.cognigy.com/) - Enterprise platform for AI agents that automate customer service over voice and chat. ([Read more](/details/cognigy.md)) `AI-Powered` `Enterprise`
+- [Communicate](https://communicate.so/) - AI support agent that answers customers from your help content, runs only the tasks you allow and hands off to a teammate when a person is needed. ([Read more](/details/communicate.md)) `AI-Powered` `Paid`
 - [Crescendo](https://www.crescendo.ai/) - AI-native customer experience platform that combines AI agents with human support. ([Read more](/details/crescendo.md)) `AI-Powered`
 - [Cresta](https://cresta.com/) - Contact-center platform with AI agents and real-time coaching for support teams. ([Read more](/details/cresta.md)) `AI-Powered` `Enterprise`
 - [Decagon](https://decagon.ai/) - AI customer support agents that resolve tickets and run workflows across channels. ([Read more](/details/decagon.md)) `AI-Powered` `Enterprise`
@@ -173,6 +174,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Predis.ai](https://predis.ai/) - AI ad generator that turns text prompts into ads and video ads, with social post creation. ([Read more](/details/predis-ai.md)) `AI-Powered` `Freemium`
 - [Profound](https://www.tryprofound.com/) - AI marketing platform that shows what customers ask AI assistants, deploys agents to act on it and measures the results. ([Read more](/details/profound.md)) `AI-Powered` `Enterprise`
 - [Search Atlas](https://searchatlas.com/) - SEO automation platform that automates content creation, ad management, technical repairs and site monitoring, and tracks visibility in Google and AI answers. ([Read more](/details/search-atlas.md)) `AI-Powered`
+- [Sofia](https://www.sofia-post.com/en) - Social media agent that prepares posts from a business profile and media library, schedules publication and tracks post performance. ([Read more](/details/sofia.md)) `AI-Powered` `Free Plan`
 - [SpokesX](https://www.spokesx.com/) - AI video marketing workspace whose SpokesX Agent plans campaigns, writes scripts and designs videos with reusable AI actors, showing the credit cost before each generation. ([Read more](/details/spokesx.md)) `AI-Powered` `Paid`
 - [Typeface](https://www.typeface.ai/) - Enterprise marketing platform with agents that create and manage brand content. ([Read more](/details/typeface.md)) `AI-Powered` `Enterprise`
 - [Vidmoat](https://vidmoat.com/) - Agentic AI video editor: describe the video and its agent edits your footage on a real, editable timeline. ([Read more](/details/vidmoat.md)) `AI-Powered` `Freemium`
