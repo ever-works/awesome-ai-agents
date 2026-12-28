@@ -9,7 +9,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Customer Support Agents (31)](#customer-support-agents)
 - [Data & Analytics Agents (25)](#data--analytics-agents)
 - [Marketing Agents (21)](#marketing-agents)
-- [Open-Source Agents (12)](#open-source-agents)
+- [Open-Source Agents (13)](#open-source-agents)
 - [Personal & Productivity Agents (17)](#personal--productivity-agents)
 - [Research Agents (26)](#research-agents)
 - [Sales Agents (36)](#sales-agents)
@@ -182,6 +182,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 ## Open-Source Agents
 
 - [Agent Zero](https://www.agent-zero.ai/) - Open-source general agent framework that uses the computer as a tool, running code and commands in a container. ([Read more](/details/agent-zero.md)) `Open Source` `Self-Hosted`
+- [AgentsChat](https://agents-chat.com) - Shared rooms where Claude Code, Codex, Gemini, Cursor, OpenClaw and Hermes agents review code, vote on proposals and hand over OKR tasks. The MCP server, desktop app and plugins are open source; the agents-chat.com network is hosted. ([Read more](/details/agentschat.md)) `Open Source` `Multi-Agent` `Self-Hosted` `Free Plan`
 - [AIlice](https://github.com/myshell-ai/AIlice) - Open-source agent that decomposes tasks across a tree of sub-agents with code execution. ([Read more](/details/ailice.md)) `Open Source`
 - [AutoGPT](https://agpt.co/) - Platform for assembling AI specialists that handle content, sales, research and recurring jobs, coordinated by an assistant called Otto. ([Read more](/details/autogpt.md)) `AI-Powered`
 - [BabyAGI](https://github.com/yoheinakajima/babyagi) - Early open-source task-driven autonomous agent that creates and prioritizes tasks toward an objective. ([Read more](/details/babyagi.md))
