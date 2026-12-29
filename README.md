@@ -8,11 +8,11 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Coding Agents (52)](#coding-agents)
 - [Customer Support Agents (31)](#customer-support-agents)
 - [Data & Analytics Agents (25)](#data--analytics-agents)
-- [Marketing Agents (21)](#marketing-agents)
+- [Marketing Agents (22)](#marketing-agents)
 - [Open-Source Agents (13)](#open-source-agents)
 - [Personal & Productivity Agents (17)](#personal--productivity-agents)
 - [Research Agents (26)](#research-agents)
-- [Sales Agents (36)](#sales-agents)
+- [Sales Agents (37)](#sales-agents)
 - [Workflow & Operations Agents (42)](#workflow--operations-agents)
 
 
@@ -169,6 +169,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Jasper](https://www.jasper.ai/) - Marketing AI platform with agents that plan campaigns and produce on-brand content. ([Read more](/details/jasper.md)) `AI-Powered`
 - [Madgicx](https://madgicx.com/) - Ad management platform with AI that analyzes and optimizes Meta ad campaigns. ([Read more](/details/madgicx.md)) `AI-Powered`
 - [Omneky](https://www.omneky.com/) - Generator for on-brand image and video ads that can be launched across ad networks such as Meta, Google, TikTok and LinkedIn. ([Read more](/details/omneky.md)) `AI-Powered`
+- [Overdrive Lab Agent](https://overdrivelab.com/agents) - Hosted connector that lets an AI assistant such as Claude draft, review and schedule social posts for a brand on X, Facebook, Instagram, Threads and Bluesky. ([Read more](/details/overdrive-lab-agent.md)) `AI-Powered` `Paid` `Free Trial`
 - [Pencil](https://www.trypencil.com/) - Marketing platform that aggregates AI models, enforces governance and generates ad creative at scale. ([Read more](/details/pencil.md)) `AI-Powered`
 - [Persado](https://www.persado.com/) - Enterprise platform that generates and tests marketing language across channels. ([Read more](/details/persado.md)) `AI-Powered` `Enterprise`
 - [Predis.ai](https://predis.ai/) - AI ad generator that turns text prompts into ads and video ads, with social post creation. ([Read more](/details/predis-ai.md)) `AI-Powered` `Freemium`
@@ -248,6 +249,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 
 - [11x](https://www.11x.ai/) - Digital workers for sales: Alice prospects and runs outbound, and Julian handles voice conversations. ([Read more](/details/11x.md)) `AI-Powered` `Enterprise`
 - [Actively AI](https://www.actively.ai/) - Sales agents that research accounts and surface prospects and talking points. ([Read more](/details/actively-ai.md)) `AI-Powered`
+- [Airscale](https://airscale.io) - B2B prospecting and lead enrichment platform that builds targeted prospect lists, finds verified emails and phone numbers, and enriches leads using 50+ data sources and AI research tools. Includes an API and a remote MCP server with 45 tools. ([Read more](/details/airscale.md)) `AI-Powered` `Free Trial` `Paid`
 - [AiSDR](https://aisdr.com/) - AI sales development agent that writes and sends outreach and replies to prospects. ([Read more](/details/aisdr.md)) `AI-Powered`
 - [Amplemarket](https://www.amplemarket.com/) - Sales platform with an AI copilot that finds leads and drafts outbound sequences. ([Read more](/details/amplemarket.md)) `AI-Powered`
 - [Apollo.io](https://www.apollo.io/) - Sales intelligence and engagement platform with AI assistants for prospecting and outreach. ([Read more](/details/apollo-io.md)) `AI-Powered` `Free Plan`
