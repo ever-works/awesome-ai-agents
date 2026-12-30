@@ -13,7 +13,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Personal & Productivity Agents (17)](#personal--productivity-agents)
 - [Research Agents (26)](#research-agents)
 - [Sales Agents (37)](#sales-agents)
-- [Workflow & Operations Agents (42)](#workflow--operations-agents)
+- [Workflow & Operations Agents (43)](#workflow--operations-agents)
 
 
 ## Browser & Computer-Use Agents
@@ -308,6 +308,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [K8sGPT](https://k8sgpt.ai/) - Open-source tool that scans Kubernetes clusters, finds problems and explains them with AI. ([Read more](/details/k8sgpt.md)) `Open Source` `AI-Powered`
 - [Kognitos](https://www.kognitos.com/) - Automation platform where processes are written in natural language and run by AI. ([Read more](/details/kognitos.md)) `AI-Powered` `Enterprise`
 - [Legora](https://legora.com/) - Collaborative legal AI workspace with agents for review, research and drafting. ([Read more](/details/legora.md)) `AI-Powered` `Enterprise`
+- [Manor AI](https://github.com/manor-os/manor-ai) - Source-available AI agent workspaces for businesses. Agents work on the team's documents, tasks and tools, with human approval gates for actions on outside systems. Runs on Manor Cloud or self-hosted with Docker Compose. ([Read more](/details/manor-ai.md)) `AI-Powered` `Multi-Agent` `Self-Hosted`
 - [Moveworks](https://www.moveworks.com/) - Employee-support agent platform that resolves IT and HR requests across company systems. ([Read more](/details/moveworks.md)) `AI-Powered` `Enterprise`
 - [NeuBird](https://neubird.ai/) - AI agent for IT operations that diagnoses incidents across systems. ([Read more](/details/neubird.md)) `AI-Powered`
 - [PagerDuty](https://www.pagerduty.com/) - Operations platform with AI agents for incident response and on-call workflows. ([Read more](/details/pagerduty.md)) `AI-Powered` `Enterprise`
