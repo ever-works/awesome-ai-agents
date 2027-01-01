@@ -6,7 +6,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 
 - [Browser & Computer-Use Agents (19)](#browser--computer-use-agents)
 - [Coding Agents (52)](#coding-agents)
-- [Customer Support Agents (31)](#customer-support-agents)
+- [Customer Support Agents (32)](#customer-support-agents)
 - [Data & Analytics Agents (25)](#data--analytics-agents)
 - [Marketing Agents (22)](#marketing-agents)
 - [Open-Source Agents (13)](#open-source-agents)
@@ -115,6 +115,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Netomi](https://www.netomi.com/) - Agentic customer service platform for enterprises handling chat, email and voice. ([Read more](/details/netomi.md)) `AI-Powered` `Enterprise`
 - [Observe.AI](https://www.observe.ai/) - Contact center platform with AI agents and conversation analytics. ([Read more](/details/observe-ai.md)) `AI-Powered` `Enterprise`
 - [Parloa](https://www.parloa.com/) - Platform for building and running AI voice agents for customer service. ([Read more](/details/parloa.md)) `AI-Powered` `Enterprise`
+- [Peeve](https://peeve.ai/) - AI customer support agent that replaces your help desk or syncs with Zendesk, exposing 81 tools over remote Streamable HTTP MCP and a REST API. ([Read more](/details/peeve.md)) `AI-Powered`
 - [PolyAI](https://poly.ai/) - Voice AI agents that handle customer calls for enterprises. ([Read more](/details/polyai.md)) `AI-Powered` `Enterprise`
 - [Regal](https://www.regal.ai/) - Platform with AI phone agents for customer engagement and support. ([Read more](/details/regal.md)) `AI-Powered`
 - [Replicant](https://www.replicant.com/) - Voice AI agents that handle contact center calls end to end. ([Read more](/details/replicant.md)) `AI-Powered` `Enterprise`
