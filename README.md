@@ -10,7 +10,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Data & Analytics Agents (25)](#data--analytics-agents)
 - [Marketing Agents (22)](#marketing-agents)
 - [Open-Source Agents (13)](#open-source-agents)
-- [Personal & Productivity Agents (17)](#personal--productivity-agents)
+- [Personal & Productivity Agents (18)](#personal--productivity-agents)
 - [Research Agents (26)](#research-agents)
 - [Sales Agents (37)](#sales-agents)
 - [Workflow & Operations Agents (43)](#workflow--operations-agents)
@@ -208,6 +208,7 @@ A curated directory of ready-to-use AI agents that carry out multi-step tasks: c
 - [Microsoft 365 Copilot](https://www.microsoft.com/microsoft-365/copilot) - Assistant and agents inside Microsoft 365 apps that draft, summarize and carry out work with company data. ([Read more](/details/microsoft-365-copilot.md)) `AI-Powered` `Enterprise`
 - [Motion](https://www.usemotion.com/) - Productivity platform with AI projects, tasks, calendar, meetings, docs, notes and reports in one app. ([Read more](/details/motion.md)) `AI-Powered`
 - [Notion AI Agent](https://www.notion.com/product/ai) - Agent inside Notion that builds pages, updates databases and carries out multi-step workspace tasks. ([Read more](/details/notion-ai-agent.md)) `AI-Powered`
+- [OpeningsFirst](https://openingsfirst.com/) - Job search agent for ChatGPT and Claude: reads 150,000+ company career pages every day, finds new US and India jobs, and prepares the résumé and answers for a chosen job. ([Read more](/details/openingsfirst.md)) `AI-Powered` `Freemium`
 - [Poke](https://poke.com/) - Personal assistant reached through messaging that handles email, scheduling and reminders. ([Read more](/details/poke.md)) `AI-Powered`
 - [Reclaim.ai](https://reclaim.ai/) - Calendar assistant that schedules tasks, habits and meetings around the rest of the day. ([Read more](/details/reclaim-ai.md)) `AI-Powered` `Freemium`
 - [Sana](https://sana.ai/) - Workplace AI assistant and agents that search company knowledge and take actions across apps. ([Read more](/details/sana.md)) `AI-Powered` `Enterprise`
